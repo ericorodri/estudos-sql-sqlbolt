@@ -1,0 +1,21 @@
+--Liste todos os diretores em ordem alfabética, sem duplicatas
+SELECT DISTINCT director 
+FROM movies 
+ORDER BY director ASC;
+
+--Liste os 4 últimos filmes lançados, do mais recente para o mais antigo
+SELECT * 
+FROM movies 
+ORDER BY year DESC 
+LIMIT 4;
+
+--Liste os 5 primeiros filmes em ordem alfabética
+SELECT * 
+FROM movies 
+ORDER BY title ASC 
+LIMIT 5;
+--Liste os próximos 5 filmes em ordem alfabética — ou seja, pula os 5 primeiros
+SELECT * 
+FROM movies 
+ORDER BY title ASC 
+LIMIT 5 OFFSET 5;
