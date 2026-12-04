@@ -1,0 +1,13 @@
+--Encontre a lista de todos os prédios que têm funcionários — como a tabela employees já lista quem está alocado, basta pegar os prédios únicos dela
+SELECT DISTINCT building 
+FROM employees;
+
+--Encontre a lista de todos os prédios e suas capacidades
+SELECT building_name, capacity 
+FROM buildings;
+
+--Liste todos os prédios e os cargos distintos dos funcionários em cada prédio, incluindo os prédios vazios
+SELECT DISTINCT building_name, role 
+FROM buildings 
+LEFT JOIN employees 
+    ON buildings.building_name = employees.building;
