@@ -1,0 +1,20 @@
+--Encontre o filme com id igual a 6
+SELECT * 
+FROM movies 
+WHERE id = 6;
+
+--Encontre os filmes lançados entre os anos 2000 e 2010
+SELECT * 
+FROM movies 
+WHERE year BETWEEN 2000 AND 2010;
+
+--Encontre os filmes NÃO lançados entre os anos 2000 e 2010
+SELECT * 
+FROM movies 
+WHERE year NOT BETWEEN 2000 AND 2010;
+
+--Encontre os 5 primeiros filmes da Pixar e seus anos de lançamento — dica: na tabela, os 5 primeiros têm id de 1 a 5
+SELECT title, year 
+FROM movies 
+WHERE id <= 5;
+
