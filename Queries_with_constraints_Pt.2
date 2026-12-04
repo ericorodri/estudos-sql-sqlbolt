@@ -1,0 +1,19 @@
+--Encontre todos os filmes Toy Story
+SELECT * 
+FROM movies 
+WHERE title LIKE "Toy Story%";
+
+--Encontre todos os filmes dirigidos por John Lasseter
+SELECT * 
+FROM movies 
+WHERE director = "John Lasseter";
+
+--Encontre todos os filmes e diretores que NÃO foram dirigidos por John Lasseter
+SELECT title, director 
+FROM movies 
+WHERE director != "John Lasseter";
+
+--Encontre todos os filmes "WALL-"
+SELECT * 
+FROM movies 
+WHERE title LIKE "WALL-_";
