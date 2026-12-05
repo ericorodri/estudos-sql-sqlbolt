@@ -1,0 +1,11 @@
+--Encontre o nome e o cargo de todos os funcionários que ainda não foram alocados em nenhum prédio
+SELECT name, role 
+FROM employees 
+WHERE building IS NULL;
+
+--Encontre os nomes dos prédios que não têm nenhum funcionário — aqui juntamos todos os prédios com os funcionários e filtramos onde o nome do funcionário ficou NULL
+SELECT DISTINCT building_name 
+FROM buildings 
+LEFT JOIN employees 
+    ON buildings.building_name = employees.building 
+WHERE employees.name IS NULL;
