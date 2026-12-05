@@ -1,0 +1,11 @@
+--Encontre o número de filmes que cada diretor dirigiu
+SELECT director, COUNT(id) AS total_movies
+FROM movies
+GROUP BY director;
+
+--Encontre o total de vendas domésticas e internacionais que podem ser atribuídas a cada diretor
+SELECT director, SUM(domestic_sales + international_sales) AS cumulative_sales_from_all_movies
+FROM movies
+INNER JOIN boxoffice
+    ON movies.id = boxoffice.movie_id
+GROUP BY director;
