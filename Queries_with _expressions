@@ -1,0 +1,16 @@
+--Liste todos os filmes e suas vendas combinadas em milhões de dólares
+SELECT title, (domestic_sales + international_sales) / 1000000.0 AS gross_sales_millions
+FROM movies
+INNER JOIN boxoffice
+    ON movies.id = boxoffice.movie_id;
+
+--Liste todos os filmes e suas avaliações em porcentagem — na tabela, a nota vai de 0 a 10, então multiplicamos por 10
+SELECT title, rating * 10 AS rating_percent
+FROM movies
+INNER JOIN boxoffice
+    ON movies.id = boxoffice.movie_id;
+
+--Liste todos os filmes lançados em anos pares — um número é par quando o resto da divisão dele por 2 (year % 2) é igual a zero
+SELECT title, year
+FROM movies
+WHERE year % 2 = 0;
