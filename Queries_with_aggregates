@@ -1,0 +1,13 @@
+--Encontre o maior tempo que um funcionário está no estúdio
+SELECT MAX(years_employed) AS max_years_employed
+FROM employees;
+
+--Para cada cargo, encontre a média de anos trabalhados pelos funcionários naquele cargo
+SELECT role, AVG(years_employed) AS average_years_employed
+FROM employees
+GROUP BY role;
+
+--Encontre o número total de anos trabalhados pelos funcionários em cada prédio
+SELECT building, SUM(years_employed) AS total_years_employed
+FROM employees
+GROUP BY building;
