@@ -1,0 +1,7 @@
+--Adicione a nova produção do estúdio, Toy Story 4, à lista de filmes — você pode usar qualquer diretor
+INSERT INTO movies (title, director, year, length_minutes)
+VALUES ("Toy Story 4", "Josh Cooley", 2019, 100);
+
+--Adicione o registro na tabela BoxOffice com nota 8.7, 340 milhões domésticos e 270 milhões internacionais — como Toy Story 4 ganhou o id = 15, usamos 15 no movie_id
+INSERT INTO boxoffice (movie_id, rating, domestic_sales, international_sales)
+VALUES (15, 8.7, 340000000, 270000000);
