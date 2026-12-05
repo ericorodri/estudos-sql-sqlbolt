@@ -1,0 +1,15 @@
+--Encontre o número de Artistas no estúdio, sem usar a cláusula HAVING
+SELECT role, COUNT(*) AS number_of_artists
+FROM employees
+WHERE role = "Artist";
+
+--Encontre o número de funcionários de cada cargo no estúdio
+SELECT role, COUNT(*) AS number_of_employees
+FROM employees
+GROUP BY role;
+
+--Encontre o número total de anos trabalhados por todos os Engenheiros
+SELECT role, SUM(years_employed) AS total_years_employed
+FROM employees
+GROUP BY role
+HAVING role = "Engineer";
