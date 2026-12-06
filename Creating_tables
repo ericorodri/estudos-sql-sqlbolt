@@ -1,0 +1,6 @@
+--Crie uma nova tabela chamada Database com as colunas Name, Version e Download_count
+CREATE TABLE Database (
+    Name TEXT,
+    Version FLOAT,
+    Download_count INTEGER
+);
