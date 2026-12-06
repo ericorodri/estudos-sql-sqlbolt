@@ -1,0 +1,7 @@
+--Adicione uma coluna chamada Aspect_ratio com o tipo de dado FLOAT
+ALTER TABLE movies
+ADD Aspect_ratio FLOAT;
+
+--Adicione outra coluna chamada Language com o tipo TEXT e valor padrão "English"
+ALTER TABLE movies
+ADD Language TEXT DEFAULT "English";
