@@ -1,0 +1,5 @@
+--Remova a tabela Movies
+DROP TABLE IF EXISTS movies;
+
+--E remova a tabela BoxOffice também
+DROP TABLE IF EXISTS boxoffice;
