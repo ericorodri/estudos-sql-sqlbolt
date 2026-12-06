@@ -1,0 +1,7 @@
+--Remova todos os filmes lançados antes de 2005
+DELETE FROM movies
+WHERE year < 2005;
+
+--Remova todos os filmes dirigidos por Andrew Stanton
+DELETE FROM movies
+WHERE director = "Andrew Stanton";
